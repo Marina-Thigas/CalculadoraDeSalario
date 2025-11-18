@@ -1,0 +1,1 @@
+C:\Calculadora\calculadora\Calculadora.csproj;x64
